@@ -25,4 +25,6 @@ Copy `.env.sample` to `.env` and set `API_KEY` (from Google AI Studio).
 Runs once a day on GitHub Actions: TODO add link to the latest run
 
 ## Sample answer
-![Sample answer](Screenshot.png,Screenshot2.png)
+![Sample answer](screenshot.png)
+
+![Second answer](screenshot2.png)
