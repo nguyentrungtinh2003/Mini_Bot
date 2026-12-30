@@ -22,7 +22,7 @@ Copy `.env.sample` to `.env` and set `API_KEY` (from Google AI Studio).
 - The assistant was tested with `ask.py` (Gemini API) using the required system prompt.
 
 ## Daily job
-Runs once a day on GitHub Actions: [job log](https://github.com/nguyentrungtinh2003/Mini_Bot/actions/runs/52665138685/job/162982806799)
+Runs once a day on GitHub Actions: [job log](https://github.com/nguyentrungtinh2003/Mini_Bot/actions/runs/52702078108/job/163103667720)
 
 ## Sample answer
 ![Sample answer](screenshot.png)
