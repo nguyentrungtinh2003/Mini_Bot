@@ -61,7 +61,7 @@ def to_markdown(article):
 def scrape():
     """Save articles to OUTPUT_DIR and return one record per article."""
     OUTPUT_DIR.mkdir(exist_ok=True)
-    limit = int(os.getenv("MAX_ARTICLES", "50"))
+    limit = int(os.getenv("MAX_ARTICLES", "30"))
     records = []
     for article in fetch_articles(limit):
         path = OUTPUT_DIR / f"{make_slug(article)}.md"
