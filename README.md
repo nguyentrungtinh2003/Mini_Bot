@@ -14,7 +14,7 @@ Copy `.env.sample` to `.env` and set `API_KEY` (from Google AI Studio).
     docker build -t mini-bot . && docker run -e API_KEY=... mini-bot main.py
 
 ## How it works
-- Takes the 50 most recently updated articles (`MAX_ARTICLES`), plus the YouTube guide
+- Takes the 30 most recently updated articles (`MAX_ARTICLES`), plus the YouTube guide
   so the sanity-check question can always be answered.
 - A SHA-256 of each Markdown file is stored as document metadata, so no local state is needed.
 - Chunking: 400 tokens with 40 overlap, keeping short how-to steps together.
