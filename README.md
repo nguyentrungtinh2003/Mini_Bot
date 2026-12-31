@@ -24,7 +24,15 @@ Copy `.env.sample` to `.env` and set `API_KEY` (from Google AI Studio).
 
 ## Daily job
 Runs once a day on GitHub Actions: [all runs](https://github.com/nguyentrungtinh2003/Mini_Bot/actions/workflows/daily.yml) ·
-[sample log](https://github.com/nguyentrungtinh2003/Mini_Bot/actions/runs/52884918526/job/163722524232)
+[sample log](https://github.com/nguyentrungtinh2003/Mini_Bot/actions/runs/52923883626/job/163850265695)
+
+### All runs
+![All daily job runs](daily-runs.png)
+
+### Sample log
+![Daily job summary](screenshot3.png)
+
+![Daily job upload details](screenshot4.png)
 
 ## Sample answer
 ![Sample answer](screenshot.png)
