@@ -11,7 +11,8 @@ Copy `.env.sample` to `.env` and set `API_KEY` (from Google AI Studio).
     python main.py                      # scrape and upload the delta
     python ask.py "How do I add a YouTube video?"
     python -m pytest
-    docker build -t mini-bot . && docker run -e API_KEY=... mini-bot main.py
+    docker build -t mini-bot .
+    docker run -e API_KEY=... mini-bot main.py
 
 ## How it works
 - Takes the 30 most recently updated articles (`MAX_ARTICLES`), plus the YouTube guide
@@ -22,7 +23,8 @@ Copy `.env.sample` to `.env` and set `API_KEY` (from Google AI Studio).
 - The assistant was tested with `ask.py` (Gemini API) using the required system prompt.
 
 ## Daily job
-Runs once a day on GitHub Actions: [job log](https://github.com/nguyentrungtinh2003/Mini_Bot/actions/runs/52884918526/job/163722524232)
+Runs once a day on GitHub Actions: [all runs](https://github.com/nguyentrungtinh2003/Mini_Bot/actions/workflows/daily.yml) ·
+[sample log](https://github.com/nguyentrungtinh2003/Mini_Bot/actions/runs/52884918526/job/163722524232)
 
 ## Sample answer
 ![Sample answer](screenshot.png)
